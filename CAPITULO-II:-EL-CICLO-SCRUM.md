@@ -1,1 +1,49 @@
-LAURA
+# Resumen de contenidos 
+
+El ciclo de trabajo en Scrum se apoya en **sprints**, que son iteraciones o bloques de trabajo de entre 1 y 3 semanas. Para llevarlos a cabo, las personas se dividen en tres roles muy concretos:
+
+### Roles Principales
+* **Propietario del producto**: Decide qué hay que hacer y establece las prioridades.
+* **Desarrolladores**: Es el grupo (idealmente de 3 a 9 personas) responsable de construir el producto.
+* **Scrum Master**: Quien vigila que se cumplan las normas de Scrum y soluciona los problemas o bloqueos del equipo.
+
+### Artefactos
+Todo el trabajo se gestiona utilizando tres "artefactos":
+* La **Pila del producto** es la lista global con todas las necesidades del proyecto.
+* La **Pila del sprint** agrupa únicamente el trabajo que el equipo va a realizar durante ese ciclo específico.
+* El **Incremento** es la meta final: una parte del producto totalmente terminada y lista para utilizarse.
+
+### Eventos
+Para mantener el ritmo, el equipo se apoya en cuatro reuniones o eventos:
+* Arrancan con la **Planificación** para fijar el objetivo y decidir cómo lograrlo.
+* Día a día, hacen un **Scrum diario** rápido (máximo 15 minutos) para sincronizar el trabajo.
+* Al terminar el ciclo, celebran una **Revisión** para mostrar el trabajo conseguido y una **Retrospectiva** interna para analizar sus fallos y buscar formas de trabajar mejor en el siguiente sprint.
+
+### Medición Ágil
+Finalmente, a la hora de medir el trabajo, el enfoque ágil no se fija en lo que ya está hecho, sino en el esfuerzo que *falta* por delante. Además, en lugar de calcular en horas reales, suelen usar unidades relativas (como los "puntos de historia") porque asumen que prever tiempos exactos es casi imposible.
+
+# Glosario de términos
+
+* **Gráfico de avance:** Gráfico que indica el trabajo pendiente y la velocidad a la que se están completando las unidades de trabajo. Sirve para deducir si se completarán en el tiempo estimado.
+* **Definición de Hecho:** Un acuerdo sobre los criterios que se deben cumplir para considerar que una parte del trabajo (como una historia o tarea) está totalmente terminada.
+* **Definición de Preparado:** Un acuerdo que define exactamente cuándo un elemento o historia de la pila del producto está listo para poder incluirse en un sprint.
+* **Desarrolladores:** Son los profesionales que construyen el producto y realizan el incremento en cada sprint. En Scrum no solo se refiere a programadores, sino a cualquier persona cuyo trabajo contribuya a construir el incremento.
+* **Épica:** Es una historia de usuario que es demasiado grande y está muy poco definida. Debido a su tamaño y falta de detalle, no sirve como unidad de trabajo directa en un sprint y debe desglosarse.
+* **Historia de usuario:** Descripción corta, simple y específica del valor que el producto debe proporcionar al usuario final, escrita desde la perspectiva de dicho usuario.
+* **Incremento:** Es el resultado de cada sprint. Consiste en una parte del producto desarrollada, probada y en condiciones de ser usada (codificación limpia y documentada).
+* **Pila del producto:** Es la lista o relación de los requisitos del producto. Está priorizada, en constante evolución y es responsabilidad exclusiva del Propietario del producto.
+* **Pila del sprint:** Es la lista de trabajo o requisitos comprometidos por el equipo para realizar durante un sprint específico. Tiene el nivel de detalle suficiente para su ejecución.
+* **Propietario del producto:** Es una sola persona que representa al cliente. Su principal responsabilidad es el valor del producto y es quien determina las prioridades.
+* **Puntos de historia:** Es la unidad de trabajo relativa más habitual para estimar el tamaño o esfuerzo de las tareas sin usar horas exactas.
+* **Scrum Master:** Es el responsable de gestionar y facilitar la ejecución de las reglas de Scrum. Se asegura de que todos entiendan el marco de trabajo y ayuda a solucionar impedimentos.
+* **Sprint (o iteración):** Es el ciclo de desarrollo básico en el marco estándar de Scrum. Tiene una duración fija (recomendada inferior a un mes) en el que se construye un incremento de producto.
+* **Timeboxing:** Es la técnica de utilizar un tiempo prefijado para cada iteración o sprint, lo que ayuda a mantener la producción a un ritmo fijo.
+
+
+# Diagrama conceptual
+
+
+
+#Preguntas de comprensión
+
+#Enlaces de interés
