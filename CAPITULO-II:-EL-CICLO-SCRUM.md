@@ -41,9 +41,22 @@ Finalmente, a la hora de medir el trabajo, el enfoque ágil no se fija en lo que
 
 
 # Diagrama conceptual
+![Diagrama del flujo Scrum](https://github.com/lauralasierra/Ing_Gest_Poyectos/blob/b260e588dd93f0eeca3b3fdb7d0992bed90f4f2a/Diagrama_CapituloII.png)
 
+# Preguntas de comprensión
+### 1. ¿Cuál es la principal diferencia entre la gestión de proyectos predictiva y la ágil?
+La gestión predictiva se basa en la planificación y el control para garantizar el cumplimiento de un plan cerrado. La gestión ágil (o evolutiva) busca entregar resultados tangibles pronto, permitiendo responder a tiempo a los cambios y evolucionar el producto de forma continua.
 
+### 2. ¿Quién tiene la responsabilidad de gestionar y priorizar la "Pila del producto"? 
+El **Propietario del producto**. Es la única persona encargada de decidir qué se pone, qué se quita y cuál es el orden de prioridad de los requisitos según el valor que aportan al cliente.
 
-#Preguntas de comprensión
+### 3. ¿Qué requisitos debe cumplir un "Incremento" al finalizar un sprint?
+Debe ser una parte del producto operativa, terminada, probada y documentada. Debe estar en condiciones de ser entregada y usada por el cliente, por lo que no se consideran incrementos a los prototipos o partes pendientes de pruebas.
 
-#Enlaces de interés
+### 4. ¿En qué se diferencia la "Revisión del sprint" de la "Retrospectiva del sprint"?
+La **Revisión** se centra en el "qué": se inspecciona el incremento generado y se muestra el producto a los interesado. La **Retrospectiva** se centra en el "cómo": el equipo analiza su forma de trabajar (procesos y herramientas) para planificar mejoras en su operativa.
+
+### 5. ¿Por qué se utilizan "unidades relativas" (puntos de historia) para estimar el trabajo?
+Porque el trabajo basado en el conocimiento rara vez tiene una única solución y es difícil de prever de forma absoluta. Las unidades relativas permiten dimensionar una tarea comparándola con otra ya conocida, evitando la falta de exactitud de las estimaciones en tiempo real.
+
+# Enlaces de interés
