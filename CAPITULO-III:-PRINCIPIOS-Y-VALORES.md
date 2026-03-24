@@ -29,15 +29,20 @@ Por último, exploramos una serie de prácticas complementarias para flexibiliza
 # Preguntas de comprensión
 
 **1. ¿Por qué se dice que el marco de Scrum no funciona si solo seguimos los procesos como un robot?**
+
 Porque Scrum no es un manual de procesos garantizados, sino que se asienta sobre el talento, la inteligencia colectiva y los valores de las personas. Si aplicamos las mecánicas de scrum en un equipo desmotivado o en una cultura empresarial jerárquica, los resultados seguirán siendo mediocres.
 
 **2. ¿Qué diferencia principal existe entre medir con un gráfico "Burn down" frente a un gráfico "Burn up"?**
+
 El gráfico "Burn down" lo utilizamos los desarrolladores para ver cuánto esfuerzo o trabajo queda pendiente por terminar dentro de un sprint específico. En cambio, el "Burn up" lo utiliza el Propietario del Producto para ver la evolución general de las historias de todo el proyecto a través de múltiples sprints.
 
 **3. ¿Cuál es el propósito de limitar el "WIP" en nuestro tablero Kanban?**
+
 El WIP sirve para limitar cuántas tareas podemos estar haciendo al mismo tiempo en una fase concreta (por ejemplo, máximo 3 historias "En curso"). Esto nos permite identificar rápidamente si se están creando cuellos de botella y nos fuerza a terminar lo que empezamos antes de coger tareas nuevas.
 
 **4. ¿Por qué usamos la serie de Fibonacci para estimar con cartas en lugar de usar números normales del 1 al 10?**
+
 Porque a medida que una tarea es más compleja, nuestro margen de error al estimarla crece. Al tener que saltar entre números que cada vez se separan más (como de 8 a 13 o 21), nos obligamos a debatir si la tarea es realmente inmensa o si debemos ser más conservadores en nuestra puntuación.
+
 
 # Enlaces de interés
