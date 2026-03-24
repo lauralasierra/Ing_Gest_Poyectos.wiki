@@ -21,6 +21,9 @@ Por último, exploramos una serie de prácticas complementarias para flexibiliza
 
 # Diagrama conceptual
 
+![Diagrama del Iceberg] <img width="581" height="352" alt="DIAGRAMA CONCEPTUAL" src="https://github.com/user-attachments/assets/4cff532e-0a62-4ffe-9af1-94a693e93277" />
+
+
 # Preguntas de comprensión
 
 # Enlaces de interés
