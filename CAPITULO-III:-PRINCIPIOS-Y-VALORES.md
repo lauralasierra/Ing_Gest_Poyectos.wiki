@@ -6,6 +6,7 @@ Para que el modelo funcione de verdad, debemos interiorizar los **principios** �
 
 Por último, exploramos una serie de prácticas complementarias para flexibilizar la gestión. Para el control del avance del proyecto, aprendimos a utilizar gráficos *burn down* (para visualizar el esfuerzo pendiente día a día) y tableros Kanban (para gestionar el flujo de forma visual). En cuanto a las estimaciones, vimos el uso de unidades relativas mediante el póquer de planificación o la estimación en la pared, e incluso la alternativa #NoEstimates. Finalmente, repasamos métodos enfocados en la calidad y la mejora, destacando el diagrama de espina de pez para nuestras retrospectivas, las técnicas a prueba de fallos (poka-yoke) y el trabajo en pareja.
 
+
 # Glosario de términos
 
 * **Andon:** Sistemas de control visual en el entorno de trabajo, habitualmente con luces de colores, que alertan inmediatamente de fallos en el proceso.
@@ -19,11 +20,24 @@ Por último, exploramos una serie de prácticas complementarias para flexibiliza
 * **Trabajo en pareja (Pair programming):** Práctica donde dos desarrolladores hacen juntos la misma tarea a la vez, alternando los roles de ejecución y supervisión.
 * **WIP (Work In Process):** Límite que indica el número máximo de unidades de trabajo que el equipo tiene permitido tener activas a la vez en una misma columna de un tablero Kanban.
 
+
 # Diagrama conceptual
 
 <img width="581" height="352" alt="DIAGRAMA CONCEPTUAL" src="https://github.com/user-attachments/assets/4cff532e-0a62-4ffe-9af1-94a693e93277" />
 
 
 # Preguntas de comprensión
+
+**1. ¿Por qué se dice que el marco de Scrum no funciona si solo seguimos los procesos como un robot?**
+Porque Scrum no es un manual de procesos garantizados, sino que se asienta sobre el talento, la inteligencia colectiva y los valores de las personas. Si aplicamos las mecánicas de scrum en un equipo desmotivado o en una cultura empresarial jerárquica, los resultados seguirán siendo mediocres.
+
+**2. ¿Qué diferencia principal existe entre medir con un gráfico "Burn down" frente a un gráfico "Burn up"?**
+El gráfico "Burn down" lo utilizamos los desarrolladores para ver cuánto esfuerzo o trabajo queda pendiente por terminar dentro de un sprint específico. En cambio, el "Burn up" lo utiliza el Propietario del Producto para ver la evolución general de las historias de todo el proyecto a través de múltiples sprints.
+
+**3. ¿Cuál es el propósito de limitar el "WIP" en nuestro tablero Kanban?**
+El WIP sirve para limitar cuántas tareas podemos estar haciendo al mismo tiempo en una fase concreta (por ejemplo, máximo 3 historias "En curso"). Esto nos permite identificar rápidamente si se están creando cuellos de botella y nos fuerza a terminar lo que empezamos antes de coger tareas nuevas.
+
+**4. ¿Por qué usamos la serie de Fibonacci para estimar con cartas en lugar de usar números normales del 1 al 10?**
+Porque a medida que una tarea es más compleja, nuestro margen de error al estimarla crece. Al tener que saltar entre números que cada vez se separan más (como de 8 a 13 o 21), nos obligamos a debatir si la tarea es realmente inmensa o si debemos ser más conservadores en nuestra puntuación.
 
 # Enlaces de interés
