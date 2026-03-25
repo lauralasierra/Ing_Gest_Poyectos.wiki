@@ -64,3 +64,13 @@ La *Revisión* se centra en el "qué": se inspecciona el incremento generado y s
 Porque el trabajo basado en el conocimiento rara vez tiene una única solución y es difícil de prever de forma absoluta. Las unidades relativas permiten dimensionar una tarea comparándola con otra ya conocida, evitando la falta de exactitud de las estimaciones en tiempo real.
 
 # Enlaces de interés
+
+Material externo que nos ayuda a comprender mejor el tema: 
+- [El ciclo scrum](https://www.youtube.com/watch?v=SlZfzLRGYBA)
+- [Las 5 claves de un buen product owner, Scrum Manager Podcast](https://open.spotify.com/episode/5OwC380a6pWE1iV59Mchqosi=80e27682603a42b4&nd=1&dlsi=721ee95afa144404)
+- [Cómo crear un backlog, Scrum Manager Podcast](https://open.spotify.com/episode/7hGoEqV2uZL47uZZN6GXfk?si=2eb790bebe644aa8&nd=1&dlsi=14cf4d1c21c04379)
+- [Definition of Done, Scrum Manager Podcast](https://open.spotify.com/episode/0GjNQprSs7wbQ8s6G0lGXu?si=2d94f9fd7d1f4770&nd=1&dlsi=9750eb1434d441d2)
+- [ Cómo se crea una historia de usuario, Scrum Manager Podcast](https://open.spotify.com/episode/07cSgNf9znGHU93kAm2qaUsi=9813747ed602458b&nd=1&dlsi=5a9577d319b34657)
+- [5 características de una buena historia de usuario, Scrum Manager Podcast](https://open.spotify.com/episode/5PMBIIhu0cuW9GkA2xNGV5si=6e579095f4e542d5&nd=1&dlsi=80ba121425cb4c5f)
+- [Eventos de scrum, Scrum Manager Podcast](https://open.spotify.com/episode/7basfIeLN9L5A6FMOGHAf3?si=7d5e6974f32f49af&nd=1&dlsi=3f0104c38921452e)
+- [ Estimaciones ágiles, métricas de productividad, #Noestimates y otros animales](https://www.scrummanager.com/blog/2019/12/estimaciones-agiles-metricas-de-productividad-noestimates-y-otros-animales/)
