@@ -28,4 +28,7 @@ _Solapamiento de fases_. Práctica observada en equipos innovadores donde las et
 
 _Complejidad empírica_. Concepto que describe entornos donde no es posible predecir resultados con exactitud. Scrum se basa en la gestión empírica: inspección, adaptación y transparencia.
 
+# Diagrama
+
+
 
