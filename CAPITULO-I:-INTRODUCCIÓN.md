@@ -28,7 +28,38 @@ _Solapamiento de fases_. Práctica observada en equipos innovadores donde las et
 
 _Complejidad empírica_. Concepto que describe entornos donde no es posible predecir resultados con exactitud. Scrum se basa en la gestión empírica: inspección, adaptación y transparencia.
 
-# Diagrama
+# **Diagrama**
+<img width="1055" height="819" alt="image" src="https://github.com/user-attachments/assets/63b7f07c-aab7-458a-87f0-a96cc0b88b97" />
 
+# **Preguntas de comprensión**
+_¿Qué tres pilares sostienen el empirismo en el desarrollo de software y por qué son necesarios?_
+
+El empirismo se basa en tres pilares fundamentales: transparencia, inspección y adaptación.
+La transparencia garantiza que toda la información relevante del proceso sea visible para quienes toman decisiones, evitando suposiciones o interpretaciones erróneas.
+La inspección permite revisar de forma frecuente tanto el producto como el proceso, detectando desviaciones, errores o riesgos antes de que se vuelvan críticos.
+Finalmente, la adaptación es la capacidad de ajustar el plan, el enfoque o el trabajo en función de lo aprendido durante la inspección.
+
+_Por qué el desarrollo de software se considera un trabajo intelectual y no un trabajo mecánico?_
+
+El desarrollo de software se considera un trabajo intelectual porque depende directamente del conocimiento, la creatividad y el razonamiento humano.
+A diferencia de un trabajo mecánico o repetitivo, cada proyecto presenta problemas únicos que requieren análisis, toma de decisiones, diseño de soluciones y evaluación de alternativas.
+Además, el software no se construye siguiendo un proceso lineal y predecible: las necesidades cambian, aparecen nuevos requisitos, surgen errores inesperados y se deben tomar decisiones. Por eso, el trabajo intelectual exige colaboración, comunicación y capacidad de adaptación.
+
+_¿Qué diferencia principal existe entre un ciclo de vida predictivo y uno adaptativo en el desarrollo de software?_
+
+En un ciclo de vida predictivo, el plan se define casi por completo al inicio del proyecto. Se asume que los requisitos son estables y que el entorno no cambiará. Esto hace que cualquier modificación posterior sea costosa y difícil de gestionar.
+Por el contrario, un ciclo de vida adaptativo reconoce que el software se desarrolla en un entorno cambiante y complejo. En lugar de intentar predecir todo desde el principio, se trabaja en iteraciones cortas, inspeccionando el progreso y adaptando el plan continuamente.
+
+_¿Qué significa “entregar valor” en el contexto del desarrollo de software y por qué es tan importante?_
+
+“Entregar valor” significa proporcionar resultados que realmente aporten beneficios al usuario o al negocio, más allá de simplemente completar funcionalidades.
+El valor puede manifestarse en forma de mejor experiencia de usuario, reducción de riesgos, mayor calidad, ahorro de tiempo, eficiencia, o incluso aprendizaje temprano sobre lo que funciona y lo que no.
+En metodologías empíricas como Scrum, el valor se entrega mediante incrementos: partes del producto que están terminadas, probadas y listas para usarse.
+
+# **Enlaces de interés**
+* [Metodología Adaptive Software Development – Metodologías Ágiles](https://metodologiasagiles.org/metodologia-asd) 
+Página clara y detallada sobre ASD, sus características, su ciclo de vida y su relación con los sistemas complejos y el aprendizaje continuo.
+* [Desarrollo de Software Adaptativo – AcademiaLab](https://academialab.com/enciclopedia/desarrollo-de-software-adaptativo/)
+Un artículo claro y bien estructurado que describe el origen del ASD, sus características, su ciclo de vida y su relación con el empirismo y los sistemas complejos.
 
 
