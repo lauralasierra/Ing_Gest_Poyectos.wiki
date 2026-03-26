@@ -46,3 +46,13 @@ Porque a medida que una tarea es más compleja, nuestro margen de error al estim
 
 
 # Enlaces de interés
+
+He seleccionado algunos enlaces porque cubren las herramientas de gestión visual y estimación que hemos visto en este capítulo, permitiendo ampliar la visión teórica con ejemplos prácticos de la comunidad Scrum Manager. 
+
+**Agilevel**: Es el sitio recomendado para profundizar en la cultura, los principios y los valores ágiles más allá del marco estándar.
+
+https://agilevel.com/
+
+**Blog de Scrum Manager. Estimaciones ágiles y #NoEstimates**: Un artículo fundamental de Juan Palacio para entender las críticas a las métricas tradicionales y el movimiento #NoEstimates.
+
+https://www.scrummanager.com/blog/2019/12/estimaciones-agiles-metricas-de-productividad-noestimates-y-otros-animales/
