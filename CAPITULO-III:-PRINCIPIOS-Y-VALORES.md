@@ -23,7 +23,8 @@ Por último, exploramos una serie de prácticas complementarias para flexibiliza
 
 # Diagrama conceptual
 
-<img width="581" height="352" alt="DIAGRAMA CONCEPTUAL" src="https://github.com/user-attachments/assets/4cff532e-0a62-4ffe-9af1-94a693e93277" />
+<img width="590" height="343" alt="DIAGRAMA CONCEPTUAL" src="https://github.com/user-attachments/assets/37e05fcd-2257-4825-978e-7a1f9808e579" />
+
 
 
 # Preguntas de comprensión
