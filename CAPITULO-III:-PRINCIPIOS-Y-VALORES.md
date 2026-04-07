@@ -25,6 +25,9 @@ Por último, exploramos una serie de prácticas complementarias para flexibiliza
 
 <img width="590" height="343" alt="DIAGRAMA CONCEPTUAL" src="https://github.com/user-attachments/assets/37e05fcd-2257-4825-978e-7a1f9808e579" />
 
+<img width="2816" height="1536" alt="DIAGRAMA CONCEPTUAL II" src="https://github.com/user-attachments/assets/2841b5d9-241f-4817-afc0-840a3ab0a18a" />
+
+
 
 
 # Preguntas de comprensión
